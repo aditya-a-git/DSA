@@ -1,7 +1,7 @@
 class Solution {
     int largeSubset(vector<pair<int, int>>& nums, int i, int m, int n,
                     vector<vector<vector<int>>>& dp) {
-        if (i >= nums.size() || m < 0 || n < 0) {
+        if (i >= nums.size()) {
             return 0;
         }
 
